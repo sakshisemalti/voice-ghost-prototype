@@ -1,11 +1,10 @@
-# Voice Ghost Text Prototype
-## GSoC 2026 — Gemini CLI Idea #11
-## Author: Sakshi Semalti (@sakshisemalti)
+## Voice Ghost Text Prototype
+### Gemini CLI Idea #11
 
 This prototype demonstrates inline voice state feedback inside InputPrompt
 as ghost text — the approach suggested by jacob314 in his review of PR #18499.
 
-## Setup (5 minutes)
+### Setup
 
 ```bash
 # 1. Create folder and enter it
@@ -20,7 +19,7 @@ npm install
 npx ts-node --esm voice-ghost-text-demo.tsx
 ```
 
-## What it shows
+### What it shows
 
 - InputPrompt with cursor rendering (left/right arrow keys work)
 - Voice state appears as inline ghost text AFTER the cursor
@@ -29,7 +28,7 @@ npx ts-node --esm voice-ghost-text-demo.tsx
 - Press Esc to cancel voice
 - All 5 states shown at bottom: idle, listening, processing, speaking, error
 
-## Key code pattern
+### Key code pattern
 
 ```tsx
 {/* Ghost text inline after cursor — jacob314's suggestion */}
@@ -40,9 +39,9 @@ npx ts-node --esm voice-ghost-text-demo.tsx
 )}
 ```
 
-## Why this matters for the proposal
+### Why this matters
 This prototype shows exactly that gap filled — voice state inside InputPrompt
 where the user is already looking, not in a separate component.
 
-## Screenshot for proposal
+### Screenshot
 ![Gemini CLI Logo](images/gemini-cli-logo.png)
